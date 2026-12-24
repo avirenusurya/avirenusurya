@@ -5,7 +5,7 @@ I build AI products, from model to live app. Data Science at IIT Madras.
 **[Rooost](https://rooost.vercel.app)** is a task board that times your work. [Code](https://github.com/avirenusurya/rooost)
 
 **[EmbargoAI](https://embargoai.vercel.app)** is one shared memory for your AI tools. [Code](https://github.com/avirenusurya/Embargo)<br>
-**Top 20 finalist at Hacker House Goa 2026.** 247 builders picked from 10,000+.
+**Top 20 finalist at Hacker House Goa 2026.** 247 builders picked from 50,000+.
 
 **[Smurf](https://github.com/avirenusurya/smurf)** traces a face photo to a public post.<br>
 <sub>Only for public figures, or with permission.</sub>
