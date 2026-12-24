@@ -1,17 +1,22 @@
-# Redraws the terrace every night and puts it on its own branch, so main keeps a clean history
+# Redraws the terrace every night and whenever a visitor comes or goes, and puts it on its own branch, so main keeps a clean history
 name: Light the windows
 on:
   schedule:
     - cron: '17 0 * * *'
   workflow_dispatch:
+  issues:
+    types: [opened, deleted]
   push:
     branches: [main]
     paths: ['terrace/**', '.github/workflows/terrace.yml']
 permissions:
   contents: write
+  issues: write
+# A run that is skipped while another waits loses nobody: every run reads the whole guest list again
 concurrency: terrace
 jobs:
   draw:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'walk:')
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
@@ -27,3 +32,4 @@ jobs:
           git add terrace.svg
           git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "Tonight's windows"
           git push -qf "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" terrace
+      - run: node terrace/greet.mjs
