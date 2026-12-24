@@ -1,46 +1,13 @@
-<a href="https://suryaaaaa.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-    <img src="assets/banner-light.jpg" width="100%" alt="Surya. I build AI products, from model to live app. Data Science student.">
-  </picture>
-</a>
+<a href="https://suryaaaaa.vercel.app"><img src="assets/walk.svg" width="100%" alt="Surya and a cat walk along a street, past Rooost, EmbargoAI and Smurf. The drawing style and the weather change at each building."></a>
 
-### [Walk the street](https://suryaaaaa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/avirenusurya/) · [X](https://x.com/5uryc) · [Hugging Face](https://huggingface.co/avirenusurya)
+I build AI products, from model to live app. Data Science at IIT Madras.
 
-Data Science at IIT Madras. Mostly AI agents, retrieval and evals.
+**[Rooost](https://rooost.vercel.app)** is a task board that times your work. [Code](https://github.com/avirenusurya/rooost)
 
-<table>
-<tr>
-<td width="42%"><a href="https://rooost.vercel.app"><img src="assets/rooost.jpg" width="100%" alt="The Rooost building"></a></td>
-<td>
-<h3>Rooost</h3>
-A task board that times your work.
-<br><a href="https://rooost.vercel.app"><b>Live now, no account needed</b></a>
-<br><br>
-<a href="https://rooost.vercel.app">Open</a> · <a href="https://github.com/avirenusurya/rooost">Code</a>
-<br><sub>Personal project</sub>
-</td>
-</tr>
-<tr>
-<td width="42%"><a href="https://embargoai.vercel.app"><img src="assets/embargo.jpg" width="100%" alt="The EmbargoAI building"></a></td>
-<td>
-<h3>EmbargoAI</h3>
-One shared memory for AI tools. You decide who sees what.
-<br><a href="https://github.com/avirenusurya/Embargo/blob/main/src/eval/out/REPORT.md"><b>Zero leaks in 300,000 privacy tests</b></a>
-<br><br>
-<a href="https://embargoai.vercel.app">Open</a> · <a href="https://github.com/avirenusurya/Embargo">Code</a>
-<br><sub>Built for Hacker House Goa 2026</sub>
-</td>
-</tr>
-<tr>
-<td width="42%"><a href="https://github.com/avirenusurya/smurf"><img src="assets/smurf.jpg" width="100%" alt="The Smurf building"></a></td>
-<td>
-<h3>Smurf</h3>
-Traces a face photo to a public post.
-<br><a href="https://github.com/avirenusurya/smurf/blob/main/demo/smurf-app-1080p60.mp4"><b>Watch one run, from photo to proof</b></a>
-<br><br>
-<a href="https://github.com/avirenusurya/smurf">Code</a>
-<br><sub>Hackathon. Only public figures, or with permission</sub>
-</td>
-</tr>
-</table>
+**[EmbargoAI](https://embargoai.vercel.app)** is one shared memory for your AI tools. [Code](https://github.com/avirenusurya/Embargo)<br>
+**Top 20 finalist at Hacker House Goa 2026.** 247 builders picked from 10,000+.
+
+**[Smurf](https://github.com/avirenusurya/smurf)** traces a face photo to a public post.<br>
+<sub>Only for public figures, or with permission.</sub>
+
+[Walk the street](https://suryaaaaa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/avirenusurya/) · [X](https://x.com/5uryc) · [Hugging Face](https://huggingface.co/avirenusurya)
