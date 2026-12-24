@@ -10,4 +10,9 @@ I build AI products, from model to live app. Data Science at IIT Madras.
 **[Smurf](https://github.com/avirenusurya/smurf)** traces a face photo to a public post.<br>
 <sub>Only for public figures, or with permission.</sub>
 
+**Top 20 team at the India AI Impact Buildathon**, from 40,000+ participants.
+
 [Walk the street](https://suryaaaaa.vercel.app) · [LinkedIn](https://www.linkedin.com/in/avirenusurya/) · [X](https://x.com/5uryc) · [Hugging Face](https://huggingface.co/avirenusurya)
+
+<img src="https://raw.githubusercontent.com/avirenusurya/avirenusurya/terrace/terrace.svg" width="100%" alt="A terrace of houses at night, one for each month of the last year. Every window is a day, lit if Surya was building something.">
+<sub>My year on GitHub. Every window is a day, lit if I was building.</sub>
