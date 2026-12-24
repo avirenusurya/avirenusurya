@@ -11,32 +11,35 @@ I study Data Science at IIT Madras and work mostly on AI agents, retrieval and e
 
 <table>
 <tr>
-<td width="33%" valign="top">
-<a href="https://rooost.vercel.app"><img src="assets/rooost.jpg" width="100%" alt="The Rooost building"></a>
+<td width="42%"><a href="https://rooost.vercel.app"><img src="assets/rooost.jpg" width="100%" alt="The Rooost building"></a></td>
+<td>
 <h3>Rooost</h3>
 A calm task board that times your work and colours in each day you work.
 <br><a href="https://rooost.vercel.app"><b>Live now, no account needed</b></a>
 <br><br>
-<a href="https://rooost.vercel.app"><b>Open</b></a> · <a href="https://github.com/avirenusurya/rooost">Code</a>
+<a href="https://rooost.vercel.app">Open</a> · <a href="https://github.com/avirenusurya/rooost">Code</a>
 <br><sub>Personal project. React, TypeScript, Supabase</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://embargoai.vercel.app"><img src="assets/embargo.jpg" width="100%" alt="The EmbargoAI building"></a>
+</tr>
+<tr>
+<td width="42%"><a href="https://embargoai.vercel.app"><img src="assets/embargo.jpg" width="100%" alt="The EmbargoAI building"></a></td>
+<td>
 <h3>EmbargoAI</h3>
 One shared memory for AI tools. You decide who sees what.
 <br><a href="https://github.com/avirenusurya/Embargo/blob/main/src/eval/out/REPORT.md"><b>Zero leaks in 300,000 privacy tests</b></a>
 <br><br>
-<a href="https://embargoai.vercel.app"><b>Open</b></a> · <a href="https://github.com/avirenusurya/Embargo">Code</a>
+<a href="https://embargoai.vercel.app">Open</a> · <a href="https://github.com/avirenusurya/Embargo">Code</a>
 <br><sub>Hackathon. TypeScript, MCP, Base</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://github.com/avirenusurya/smurf"><img src="assets/smurf.jpg" width="100%" alt="The Smurf building"></a>
+</tr>
+<tr>
+<td width="42%"><a href="https://github.com/avirenusurya/smurf"><img src="assets/smurf.jpg" width="100%" alt="The Smurf building"></a></td>
+<td>
 <h3>Smurf</h3>
-Traces a face photo to a public post, then stamps the proof on a blockchain.
+Traces a face photo to a public post, then stamps the proof on a blockchain. Only for public figures, or with permission.
 <br><a href="https://github.com/avirenusurya/smurf/blob/main/demo/smurf-app-1080p60.mp4"><b>Watch one run, from photo to proof</b></a>
-<br>Only for public figures, or with permission.
 <br><br>
-<a href="https://github.com/avirenusurya/smurf"><b>Code</b></a>
+<a href="https://github.com/avirenusurya/smurf">Code</a>
 <br><sub>Hackathon. Next.js, Python, Solidity</sub>
 </td>
 </tr>
